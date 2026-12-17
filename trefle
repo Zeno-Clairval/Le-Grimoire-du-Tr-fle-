@@ -1,0 +1,6 @@
+git init
+git add index.html
+git commit -m "Le Grimoire des Quatre Feuilles"
+git branch -M main
+git remote add origin https://github.com/TON-PSEUDO/grimoire.git
+git push -u origin main
